@@ -2153,6 +2153,8 @@ https://codeforces.com/contest/1796/problem/A
 
 1045) Atoi https://leetcode.com/problems/string-to-integer-atoi/description/
 
+1046) In Search of Convenience https://codeforces.com/contest/2275/problem/A
+
 
 
 
