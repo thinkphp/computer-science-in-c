@@ -2155,6 +2155,8 @@ https://codeforces.com/contest/1796/problem/A
 
 1046) In Search of Convenience https://codeforces.com/contest/2275/problem/A
 
+1047) 15K4JR3B (Easy Version) https://codeforces.com/contest/2284/problem/A1
+
 
 
 
