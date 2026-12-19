@@ -10,6 +10,9 @@ AVL trees are self-balancing, which means that the tree height is kept to a mini
 
 - By keeping balance, the AVL Tree ensures a minimum tree height, which means that search, insert, and delete operations can be done really fast.
 
+### AVL Visual
+- https://nishkha-ansi.github.io/AVL-Tree-Visualizer/?utm_source=chatgpt.com#theory
+
 ### References
 
 - https://www.w3schools.com/dsa/dsa_data_avltrees.php
