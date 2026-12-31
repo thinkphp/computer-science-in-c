@@ -22,9 +22,10 @@ Lots of problems formulated and solved in terms of graphs
 
 - https://web.stanford.edu/class/cs97si/06-basic-graph-algorithms.pdf
 
-- https://algs4.cs.princeton.edu/41graph/
-
 - https://algs4.cs.princeton.edu/40graphs/
+
+- 
+- https://algs4.cs.princeton.edu/41graph/
 
 - https://www.cs.cmu.edu/~15451-f20/LectureNotes/
 
