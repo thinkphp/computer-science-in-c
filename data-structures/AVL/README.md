@@ -158,6 +158,6 @@ Când găsești primul nod **A** cu `BF = +2` sau `-2`, te uiți la copilul său
 * **Semne identice** (`+` cu `+` sau `-` cu `-`) → Linie dreaptă → **1 singură rotație** (în direcția opusă semnului).
 * **Semne opuse** (`+` cu `-` sau `-` cu `+`) → Cotitură (zig-zag) → **2 rotații** (prima în direcția copilului B, a doua în direcția părintelui A).
 
-### References 
+## References 
 
 https://www.w3schools.com/dsa/dsa_data_avltrees.php
