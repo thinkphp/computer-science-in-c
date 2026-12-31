@@ -1,4 +1,4 @@
-# Arbori AVL (Structuri de Date Auto-Echilibrate)
+# Arbori AVL
 
 Un **arbore AVL** (numit după inventatorii săi, Adelson-Velsky și Landis) este un **arbore binar de căutare (BST) auto-echilibrat**, în care diferența de înălțime dintre subarborele stâng și cel drept al oricărui nod este de cel mult **1**.
 
@@ -157,3 +157,7 @@ Când găsești primul nod **A** cu `BF = +2` sau `-2`, te uiți la copilul său
 ### Regula mnemotehnică scurtă
 * **Semne identice** (`+` cu `+` sau `-` cu `-`) → Linie dreaptă → **1 singură rotație** (în direcția opusă semnului).
 * **Semne opuse** (`+` cu `-` sau `-` cu `+`) → Cotitură (zig-zag) → **2 rotații** (prima în direcția copilului B, a doua în direcția părintelui A).
+
+### References 
+
+https://www.w3schools.com/dsa/dsa_data_avltrees.php
