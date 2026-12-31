@@ -24,6 +24,8 @@ Lots of problems formulated and solved in terms of graphs
 
 - https://algs4.cs.princeton.edu/41graph/
 
+- https://algs4.cs.princeton.edu/40graphs/
+
 - https://www.cs.cmu.edu/~15451-f20/LectureNotes/
 
 - https://www.cip.ifi.lmu.de/~grinberg/t/22s/graphs.pdf
