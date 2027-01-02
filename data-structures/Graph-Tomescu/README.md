@@ -1,4 +1,4 @@
-# Graphs and Trees (Data Structures - Ioan Tomescu)
+# (Data Structures - Ioan Tomescu
 
 ### Description
 
