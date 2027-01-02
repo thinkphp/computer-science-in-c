@@ -16,6 +16,19 @@ If the edges are directed, we add an arrowhead to specify its direction. The ver
       |   \
       *    \
      b       * c
+
+              g    
+           *-----------------------*j
+         /     \                  /
+        /        \               /
+       /          \             /
+      /            \         / * i
+     /              \     /     
+     * -------------* /
+     f               h
+
+
+     G1
 ```
 
      
