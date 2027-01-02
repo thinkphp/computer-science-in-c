@@ -19,12 +19,12 @@ If the edges are directed, we add an arrowhead to specify its direction. The ver
 
               g    
            *-----------------------*j
-         /     \                  /
-        /        \               /
-       /          \             /
-      /            \         / * i
-     /              \     /     
-     * -------------* /
+         /     \                   /
+        /        \        *-------/    
+       /          \      / i    
+      /            \    /     
+     /              \ /       
+     * -------------*   
      f               h
 
 
