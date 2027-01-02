@@ -8,6 +8,7 @@ If not, we may consider one of the end points as the start vertex and other as t
 Usually, when we draw a representation of G, the vertices are represented by points and the edges are represented by lines, not necessarily straight.
 
 If the edges are directed, we add an arrowhead to specify its direction. The vertex set and edge set of the graph G are also denoted by V(G) and E(G) respectively.
+```
       a
       *----------* d
       | \
@@ -15,6 +16,6 @@ If the edges are directed, we add an arrowhead to specify its direction. The ver
       |   \
       *    \
      b       * c
-
+```
 
      
