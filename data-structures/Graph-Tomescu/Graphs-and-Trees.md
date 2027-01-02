@@ -31,5 +31,5 @@ If the edges are directed, we add an arrowhead to specify its direction. The ver
      G1
 ```
 
-The Graph G1 is undirected it has V(G1) = {a,b,c,d,e,f,g,h,i,j} and E(G1) = {ab,ac,ad,fg,fh,gh,gj,hi,fi)}
+The Graph G1 is undirected it has V(G1) = {a,b,c,d,e,f,g,h,i,j} and E(G1) = {ab,ac,ad,fg,fh,gh,gj,hi,ji)}
      
